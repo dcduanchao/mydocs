@@ -1,12 +1,12 @@
 # 安装Fail2ban 防止暴力破解
 ```agsl
 #安装 EPEL 仓库（必要）
-sudo dnf install epel-release -y
+sudo apt install epel-release -y
 #安装完成后可验证：
-dnf repolist | grep epel
+apt repolist | grep epel
 
 # 安装 fail2ban（自动封 IP）
-sudo dnf install -y fail2ban
+sudo apt install -y fail2ban
 
 # 启用 fail2ban 服务
 sudo systemctl enable --now fail2ban
